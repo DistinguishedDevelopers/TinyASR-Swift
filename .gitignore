@@ -1,0 +1,4 @@
+.build/
+Binaries/
+.DS_Store
+.swiftpm/
