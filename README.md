@@ -13,7 +13,7 @@ Swift Package Manager (macOS 14+):
 ```swift
 .package(url: "https://github.com/DistinguishedDevelopers/TinyASR-Swift.git", from: "1.0.0")
 // target dependency:
-.product(name: "TinyASR", package: "TinyASR")
+.product(name: "TinyASR", package: "TinyASR-Swift")
 ```
 
 In Xcode: File → Add Package Dependencies… and paste the repository URL.
